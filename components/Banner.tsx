@@ -10,7 +10,7 @@ interface BannerProps {
 }
 
 export default function Banner({ 
-  // imageUrl = "https://louveira.com.br/wp-content/uploads/sites/14/2025/12/mega-da-virada-2025-r-1-bilhao-em-jogo-como-apostar-no-maior-premio-da-historia-v6947e6386b4b2.jpg", 
+  imageUrl = "https://louveira.com.br/wp-content/uploads/sites/14/2025/12/mega-da-virada-2025-r-1-bilhao-em-jogo-como-apostar-no-maior-premio-da-historia-v6947e6386b4b2.jpg", 
   altText = "Banner do bolão",
   height = "h-48 md:h-56"
 }: BannerProps) {
