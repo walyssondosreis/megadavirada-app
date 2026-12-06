@@ -6,7 +6,7 @@ import { supabase, Bolao, Aposta } from '@/lib/supabase';
 import Navbar from '@/components/Navbar';
 import { Plus, Users, Search, SquareArrowOutUpRight } from 'lucide-react';
 import { format } from 'date-fns';
-import Banner from '@/components/Banner';
+// import Banner from '@/components/Banner';
 
 export default function HomePage() {
   const [bolao, setBolao] = useState<Bolao | null>(null);
@@ -99,10 +99,7 @@ export default function HomePage() {
   return (
     <div className="min-h-screen bg-gradient-to-br from-gray-200 to-gray-200">
       <Navbar />
-      <Banner
-        // imageUrl='https://louveira.com.br/wp-content/uploads/sites/14/2025/12/mega-da-virada-2025-r-1-bilhao-em-jogo-como-apostar-no-maior-premio-da-historia-v6947e6386b4b2.jpg'
-
-      />
+      {/* <Banner */}
 
       <main className="max-w-4xl mx-auto px-4 py-6 sm:px-6 lg:px-8">
         <div className="bg-white rounded-xl shadow-lg p-4 sm:p-6 mb-6">
@@ -157,8 +154,7 @@ export default function HomePage() {
           {!bolao?.esta_aberto && (
             <div className="mt-4 p-4 bg-red-50 border border-red-200 rounded-lg text-center">
               <p className="text-red-800 font-semibold">
-                Bolão fechado para novas apostas. <br /> O sorteio será no dia 31/12/2025 às 22:00 no canal oficial da caixa no youtube. 
-                <a className='flex justify-center py-2 text-blue-600 gap-1 items-center ' href='https://www.youtube.com/@canalcaixa' target='blank' > <SquareArrowOutUpRight size={18} />Ir para canal</a>
+                Bolão fechado para novas apostas. 
               </p>
             </div>
           )}
